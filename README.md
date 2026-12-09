@@ -76,7 +76,7 @@ Results-driven **Java Full Stack Engineer** with **2.5+ years** of production ex
 
 <table>
 <tr>
-  <td width="50%" valign="top">
+<td valign="top">
 
 ### 🏢 Quantum Infosys · Software Engineer
 **Feb 2026 – Dec 2026 · Biratnagar, Nepal**
@@ -92,8 +92,10 @@ Results-driven **Java Full Stack Engineer** with **2.5+ years** of production ex
 - 🔍 Validate API contracts with Postman and troubleshoot QA and production issues to ensure smooth releases.
 
 </td>
+</tr>
+<tr>
+<td valign="top">
 
-<td width="50%" valign="top">
 ### 🏢 Bitskraft · Associate SWE
 **June 2024 – Jan 2026 · Kathmandu, Nepal**
 
