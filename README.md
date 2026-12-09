@@ -29,9 +29,8 @@
 
 ## 👨‍💻 About Me
 
-Results-driven **Java Full Stack Engineer** with **2+ years** of production experience building secure, high-performance **fintech applications** for enterprise banking clients. I've shipped end-to-end features across two live banking platforms — from RESTful API architecture to responsive Angular UIs — while consistently delivering clean, maintainable code in Agile environments.
+Results-driven **Java Full Stack Engineer** with **2.5+ years** of production experience building secure, high-performance **fintech applications** for enterprise banking clients. I've shipped end-to-end features across two live banking platforms — from RESTful API architecture to responsive Angular UIs — while consistently delivering clean, maintainable code in Agile environments.
 
-- 🔭 Currently building **[Mikha](https://mikha.bitskraft.com/)** — a fintech solution at Bitskraft
 - 🌱 Deepening expertise in **Microservices, System Design & Deployment Patterns**
 - 🏦 Domain experience in **Bank Auditing Systems** and **eKYC Verification Platforms**
 - 🤝 Open to collaborating on **Fintech & Backend-heavy projects**
@@ -77,8 +76,24 @@ Results-driven **Java Full Stack Engineer** with **2+ years** of production expe
 
 <table>
 <tr>
-<td width="50%" valign="top">
+  <td width="50%" valign="top">
 
+### 🏢 Quantum Infosys · Software Engineer
+**Feb 2026 – Dec 2026 · Biratnagar, Nepal**
+
+*Java / Spring Boot Development*
+
+- 🚀 Develop end-to-end backend and frontend features using Spring Boot and Angular within an Agile team, taking ownership from requirement analysis to code review and release.
+- 🔌 Design, build, and document RESTful APIs using Swagger/OpenAPI to integrate Angular modules with backend microservices.
+- 🔐 Implement stateless authentication and role-based access control (RBAC) using Spring Security and JWT.
+- 🗄️ Build the data persistence layer using Spring Data JPA and Hibernate with MySQL, implementing entity relationships, custom queries, and data operations.
+- 🐳 Containerize application services with Docker, manage deployments via Kubernetes (OpenShift), and maintain CI/CD build pipelines in Jenkins.
+- 🧪 Write unit tests using JUnit and Mockito, leveraging GitHub Copilot to accelerate boilerplate code and test-case generation while reviewing all outputs for accuracy and edge cases.
+- 🔍 Validate API contracts with Postman and troubleshoot QA and production issues to ensure smooth releases.
+
+</td>
+
+<td width="50%" valign="top">
 ### 🏢 Bitskraft · Associate SWE
 **June 2024 – Jan 2026 · Kathmandu, Nepal**
 
@@ -89,19 +104,6 @@ Results-driven **Java Full Stack Engineer** with **2+ years** of production expe
 - 🛡️ Implemented **Spring Security + JWT** auth layer with zero critical post-launch vulnerabilities
 - 📉 Reduced bug backlog by **35%** via structured QA checkpoints
 - ✅ Maintained **98% on-time sprint delivery** across 10+ Agile sprints
-
-</td>
-<td width="50%" valign="top">
-
-### 🏢 Quantum Infosys · SWE Intern
-**Oct 2023 – March 2024 · Biratnagar, Nepal**
-
-*Java / Spring Boot Development*
-
-- 🔧 Delivered **3 independent bug fixes** + 2 feature contributions within first 4 weeks
-- 🗃️ Reduced manual data-retrieval effort by **~20%** through SQL query optimisation
-- 📝 Authored technical docs for 4 modules — adopted as onboarding references for future interns
-- 🔄 Participated actively in daily standups and Agile sprint ceremonies
 
 </td>
 </tr>
